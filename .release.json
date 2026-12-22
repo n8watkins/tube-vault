@@ -12,7 +12,6 @@
   ],
   "node": "24",
   "timeZone": "America/Los_Angeles",
-  "workflows": "package",
   "repository": "n8watkins/tube-vault",
   "protect": {
     "checks": [
@@ -20,5 +19,7 @@
       "check / check"
     ]
   },
-  "visibility": "public"
+  "visibility": "public",
+  "level": "release",
+  "branchRules": true
 }

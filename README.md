@@ -138,7 +138,6 @@ TubeVault releases with [release-kit](https://github.com/n8watkins/release-kit),
 - Pull requests are squash-merged with the PR title as the subject, so the commit ends in `(#N)`; release-kit links that to the pull request in the notes.
   Nothing has to happen after a merge: there is no changelog to regenerate and no release PR.
 - Releases are cut from `review/tube-vault-v0.3.81`, the branch Chrome runs, or from `master` (`.release.json` `branches`).
-  There is no release train, because it only runs on `main` or `master`.
 - `npm run release` bumps every version file together: `package.json` and its lock, `extension/package.json` and its lock, `extension/manifest.json`, and `helper/package.json` and its lock (`.release.json` `versionFiles`).
   It prepends the release's section to `CHANGELOG.md`, commits `chore(release): vX.Y.Z` and tags it.
 
@@ -146,7 +145,7 @@ Cut a release from an up-to-date checkout of the release branch:
 
 ```bash
 npm run release -- --dry-run          # preview the version and the notes
-npm run release -- patch --push       # check, bump, changelog, commit, tag, push
+npm run release -- patch --push       # check, bump, changelog, commit, have GitHub check it, tag, push
 npm run sync:windows -- --target /mnt/c/Users/natha/Projects/Tools/tube-vault
 ```
 

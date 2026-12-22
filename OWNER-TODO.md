@@ -21,7 +21,7 @@ The default branch has a review-era name, `review/tube-vault-v0.3.81`.
 Tell Claude "rename it to main", or "keep the name".
 
 **Why.**
-A plain name is easier to type and matches the other build repos, and it would let release-kit's release train work here (the train only runs on `main` or `master`).
+A plain name is easier to type and matches the other build repos.
 GitHub's rename keeps all history, retargets open pull requests and redirects old links, but each local checkout (WSL and the Windows folder Chrome loads) then needs `git branch -m` and a new upstream, and `.release.json`, the Commit messages workflow and the docs need the new name.
 
 **Unblocks.**

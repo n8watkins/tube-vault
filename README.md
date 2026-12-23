@@ -61,6 +61,14 @@ It does not change versions, copy to another checkout, stage files, commit, or p
 
 See [SETUP.md](SETUP.md) for native messaging registration and platform-specific prerequisites.
 
+### Load it in Chrome
+
+1. Open `chrome://extensions` and turn on **Developer mode**.
+2. Click **Load unpacked** and select the `extension/` folder (not `extension/dist`).
+3. Copy the extension ID from its card and [register the local helper](SETUP.md#register-the-native-messaging-host), which downloads need.
+
+On Windows with the code in WSL, run the [Windows sync](#explicit-windows-sync) first and load the `extension` folder of the Windows copy.
+
 ## Development Commands
 
 ```bash
